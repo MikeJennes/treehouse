@@ -760,3 +760,10 @@ make dist           # Cross-compile for all platforms
 make install        # Install to $GOPATH/bin or /usr/local/bin
 make clean          # Remove build artifacts
 ```
+
+
+## About This Project
+This is a personal side project built in spare time.
+There is no official support or SLA.
+Maintenance happens when free time is available.
+⭐ Star if you enjoy it.
